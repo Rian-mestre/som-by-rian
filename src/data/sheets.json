@@ -1,0 +1,567 @@
+{
+ "A20Blueprint": {
+  "title": "A 2.0 – Blueprint caixa de médios e agudos (5\" + 4\" + tweeter)",
+  "w": 1760,
+  "h": 1120
+ },
+ "A20Corte": {
+  "title": "A 2.0 – Plano de corte e montagem",
+  "w": 1760,
+  "h": 1120
+ },
+ "A20Manual": {
+  "title": "A 2.0 – Manual de construção",
+  "w": 1760,
+  "h": 1120
+ },
+ "A20Materiais": {
+  "title": "A 2.0 – Materiais e cabos",
+  "w": 1760,
+  "h": 1120
+ },
+ "A20Visual": {
+  "title": "A 2.0 – Ilustração",
+  "w": 960,
+  "h": 1120
+ },
+ "B20Blueprint": {
+  "title": "B 2.0 – Blueprint caixa de médio-graves e médios (8\" + 6x9)",
+  "w": 1760,
+  "h": 1120
+ },
+ "B20Corte": {
+  "title": "B 2.0 – Plano de corte e montagem",
+  "w": 1760,
+  "h": 1120
+ },
+ "B20Manual": {
+  "title": "B 2.0 – Manual de construção",
+  "w": 1760,
+  "h": 1120
+ },
+ "B20Materiais": {
+  "title": "B 2.0 – Materiais e cabos",
+  "w": 1760,
+  "h": 1120
+ },
+ "B20Visual": {
+  "title": "B 2.0 – Ilustração",
+  "w": 960,
+  "h": 1120
+ },
+ "C20Blueprint": {
+  "title": "C 2.0 – Blueprint caixa de graves low-boy (15\" + 12\" + 10\")",
+  "w": 1760,
+  "h": 1120
+ },
+ "C20Corte": {
+  "title": "C 2.0 – Plano de corte e montagem",
+  "w": 1760,
+  "h": 1120
+ },
+ "C20Manual": {
+  "title": "C 2.0 – Manual de construção",
+  "w": 1760,
+  "h": 1120
+ },
+ "C20Materiais": {
+  "title": "C 2.0 – Materiais e cabos",
+  "w": 1760,
+  "h": 1120
+ },
+ "C20Visual": {
+  "title": "C 2.0 – Ilustração",
+  "w": 960,
+  "h": 1120
+ },
+ "Cronograma": {
+  "title": "CRONOGRAMA da obra",
+  "w": 1760,
+  "h": 1120
+ },
+ "CunhaCorte": {
+  "title": "Cunha Hafler – Corte, ligação e materiais",
+  "w": 1760,
+  "h": 1120
+ },
+ "CunhaManual": {
+  "title": "Cunha Hafler – Manual de construção",
+  "w": 1760,
+  "h": 1120
+ },
+ "H20Blueprint": {
+  "title": "H 2.0 – Blueprint cunha bipolar (6\" + tweeter por face)",
+  "w": 1760,
+  "h": 1120
+ },
+ "H20Corte": {
+  "title": "H 2.0 – Plano de corte e montagem",
+  "w": 1760,
+  "h": 1120
+ },
+ "H20Manual": {
+  "title": "H 2.0 – Manual de construção",
+  "w": 1760,
+  "h": 1120
+ },
+ "H20Materiais": {
+  "title": "H 2.0 – Materiais e cabos",
+  "w": 1760,
+  "h": 1120
+ },
+ "H20Visual": {
+  "title": "H 2.0 – Ilustração",
+  "w": 960,
+  "h": 1120
+ },
+ "Logo": {
+  "title": "LOGO – Som by Rian",
+  "w": 1400,
+  "h": 560
+ },
+ "M2Blueprint": {
+  "title": "Mini 2.0 – Blueprint da adaptação da caixa bob",
+  "w": 1760,
+  "h": 1120
+ },
+ "M2Compras": {
+  "title": "Mini 2.0 – Lista de compras (par)",
+  "w": 1760,
+  "h": 1120
+ },
+ "M2Eletrica": {
+  "title": "Mini 2.0 – Esquema elétrico (ZK-1001U + 4S + TWS)",
+  "w": 1760,
+  "h": 1120
+ },
+ "Main": {
+  "title": "Blueprint técnico – Caixa Sub 12\" (em pé ou deitada)",
+  "w": 1760,
+  "h": 1120
+ },
+ "MateriaisGerais": {
+  "title": "MATERIAIS GERAIS – projeto todo",
+  "w": 1760,
+  "h": 1400
+ },
+ "MiniBlueprint": {
+  "title": "Rian by Mini – Blueprint boombox 5\"",
+  "w": 1760,
+  "h": 1120
+ },
+ "MiniCompras": {
+  "title": "Rian by Mini – Lista de compras",
+  "w": 1760,
+  "h": 1120
+ },
+ "MiniEletrica": {
+  "title": "Rian by Mini – Esquema elétrico",
+  "w": 1760,
+  "h": 1120
+ },
+ "MiniManual": {
+  "title": "Rian by Mini – Manual de montagem",
+  "w": 1760,
+  "h": 1120
+ },
+ "MiniPecas": {
+  "title": "Rian by Mini – Peças e medidas",
+  "w": 1760,
+  "h": 1120
+ },
+ "MiniVisual": {
+  "title": "Rian by Mini – Ilustração",
+  "w": 960,
+  "h": 1120
+ },
+ "OpcaoB": {
+  "title": "RACK 2.0 · ideia antiga · Opção B – Blueprint torre 3 vias (8\" + 6x9 + AMT)",
+  "w": 1760,
+  "h": 1120
+ },
+ "OpcaoB2": {
+  "title": "Opção B.2 – Blueprint 3 vias (Gradiente 10\" + 6x9 Orion + tweeter domo)",
+  "w": 1760,
+  "h": 1120
+ },
+ "OpcaoB2Divisor": {
+  "title": "Opção B.2 – Divisor 3 vias 4 Ω",
+  "w": 1760,
+  "h": 1120
+ },
+ "OpcaoB2Visual": {
+  "title": "Opção B.2 – Visual da torre 3 vias 10\"",
+  "w": 960,
+  "h": 1120
+ },
+ "OpcaoBVisual": {
+  "title": "RACK 2.0 · ideia antiga · Opção B – Visual da torre 3 vias",
+  "w": 960,
+  "h": 1120
+ },
+ "OpcaoC": {
+  "title": "RACK 2.0 · ideia antiga · Opção C – Visual monitor 2 vias (6x9 + AMT)",
+  "w": 1280,
+  "h": 1000
+ },
+ "OpcaoCBlueprint": {
+  "title": "RACK 2.0 · ideia antiga · Opção C – Blueprint monitor 2 vias",
+  "w": 1760,
+  "h": 1120
+ },
+ "OpcaoHCunha": {
+  "title": "Opção H – Cunha Hafler · blueprint",
+  "w": 1760,
+  "h": 1120
+ },
+ "OpcaoHCunhaVisual": {
+  "title": "Opção H – Visual da cunha Hafler",
+  "w": 960,
+  "h": 1120
+ },
+ "PaineisBlueprint": {
+  "title": "Painéis acústicos – Blueprint",
+  "w": 1760,
+  "h": 1120
+ },
+ "PaineisManual": {
+  "title": "Painéis acústicos – Manual e materiais",
+  "w": 1760,
+  "h": 1120
+ },
+ "PaineisVisual": {
+  "title": "Painéis acústicos – Visual",
+  "w": 960,
+  "h": 1120
+ },
+ "PeTravessa": {
+  "title": "Sub 12\" – Blueprint pés travessa (soltos)",
+  "w": 1760,
+  "h": 1120
+ },
+ "R20Console": {
+  "title": "Rack 2.0 – Blueprint console de áudio",
+  "w": 1760,
+  "h": 1120
+ },
+ "R20ConsoleCorte": {
+  "title": "Console de áudio – Plano de corte e montagem",
+  "w": 1760,
+  "h": 1120
+ },
+ "R20ConsoleManual": {
+  "title": "Console de áudio – Manual de construção",
+  "w": 1760,
+  "h": 1120
+ },
+ "R20ConsoleMateriais": {
+  "title": "Console de áudio – Materiais e cabos",
+  "w": 1760,
+  "h": 1120
+ },
+ "R20ConsoleVisual": {
+  "title": "Console de áudio – Ilustração",
+  "w": 960,
+  "h": 1120
+ },
+ "R20Mesa": {
+  "title": "Mesa do PC – Blueprint",
+  "w": 1760,
+  "h": 1120
+ },
+ "R20MesaCorte": {
+  "title": "Mesa do PC – Plano de corte e montagem",
+  "w": 1760,
+  "h": 1120
+ },
+ "R20MesaManual": {
+  "title": "Mesa do PC – Manual de construção",
+  "w": 1760,
+  "h": 1120
+ },
+ "R20MesaMateriais": {
+  "title": "Mesa do PC – Materiais e cabos",
+  "w": 1760,
+  "h": 1120
+ },
+ "R20MesaVisual": {
+  "title": "Mesa do PC – Ilustração",
+  "w": 960,
+  "h": 1120
+ },
+ "R3BaseSony": {
+  "title": "Rack 3.0 – Detalhe base-gaveta do Sony (alinha toca-discos e caixote)",
+  "w": 1760,
+  "h": 1120
+ },
+ "R3Blueprint": {
+  "title": "Rack 3.0 – Blueprint (mesinha + módulos)",
+  "w": 1760,
+  "h": 1120
+ },
+ "R3CaixoteLP": {
+  "title": "Rack 3.0 – Detalhe caixote de LPs",
+  "w": 1760,
+  "h": 1120
+ },
+ "R3Completo": {
+  "title": "Rack 3.0 – Conjunto completo montado (render + planta)",
+  "w": 1760,
+  "h": 1120
+ },
+ "R3Compras": {
+  "title": "Rack 3.0 – Lista de compras",
+  "w": 1760,
+  "h": 1120
+ },
+ "R3CxPrincipal": {
+  "title": "Rack 3.0 – Caixa principal 1D · blueprint base",
+  "w": 1760,
+  "h": 1120
+ },
+ "R3CxSub": {
+  "title": "Rack 3.0 – Sub S2 low-boy 12\" · blueprint base",
+  "w": 1760,
+  "h": 1120
+ },
+ "R3CxVisual": {
+  "title": "Rack 3.0 – Caixas: ilustração 3D (1D + sub S2)",
+  "w": 1760,
+  "h": 1120
+ },
+ "R3Eletrica": {
+  "title": "Rack 3.0 – Esquema elétrico das luzes",
+  "w": 1760,
+  "h": 1120
+ },
+ "R3GavetaCD": {
+  "title": "Rack 3.0 – Detalhe gaveta K7 e CDs",
+  "w": 1760,
+  "h": 1120
+ },
+ "R3GavetaCD3D": {
+  "title": "Rack 3.0 – Gaveta K7 e CDs · passo a passo (render 3D)",
+  "w": 1760,
+  "h": 1120
+ },
+ "R3Manual1": {
+  "title": "Rack 3.0 – Montagem 1/5 · Mesinha cascata",
+  "w": 1760,
+  "h": 1120
+ },
+ "R3Manual2": {
+  "title": "Rack 3.0 – Montagem 2/5 · Luzes da mesinha e início do módulo",
+  "w": 1760,
+  "h": 1120
+ },
+ "R3Manual3": {
+  "title": "Rack 3.0 – Montagem 3/5 · Gaveta, porta, encaixe e gabarito",
+  "w": 1760,
+  "h": 1120
+ },
+ "R3Manual4": {
+  "title": "Rack 3.0 – Montagem 4/5 · Caixote de LP e posição final",
+  "w": 1760,
+  "h": 1120
+ },
+ "R3Manual5": {
+  "title": "Rack 3.0 – Montagem 5/5 · Luzes, teste e checklist",
+  "w": 1760,
+  "h": 1120
+ },
+ "R3Pecas": {
+  "title": "Rack 3.0 – Peças e plano de corte",
+  "w": 1760,
+  "h": 1120
+ },
+ "R3Surround": {
+  "title": "Rack 3.0 – Surround: cunha bipolar de parede · blueprint base",
+  "w": 1760,
+  "h": 1120
+ },
+ "R3Visual": {
+  "title": "Rack 3.0 – Render: gaveta aberta e CDs",
+  "w": 960,
+  "h": 1120
+ },
+ "R3Visual3D": {
+  "title": "Rack 3.0 – Render 3D (frente, lateral, traseira)",
+  "w": 1760,
+  "h": 1120
+ },
+ "Rack20Capa": {
+  "title": "RACK 2.0 – Projeto futuro",
+  "w": 1760,
+  "h": 600
+ },
+ "Rack20Compras": {
+  "title": "Rack 2.0 – Checklist de compras",
+  "w": 1760,
+  "h": 1120
+ },
+ "Rack20Indice": {
+  "title": "RACK 2.0 – Índice e checklist",
+  "w": 1760,
+  "h": 980
+ },
+ "Rack20MateriaisGerais": {
+  "title": "Rack 2.0 – Materiais gerais",
+  "w": 1760,
+  "h": 1120
+ },
+ "RackBlueprint": {
+  "title": "Rack console vintage – Blueprint",
+  "w": 1760,
+  "h": 1120
+ },
+ "RackEletrica2": {
+  "title": "Rack – Elétrica v1 2/2 · Caminho dos cabos (rotas valem; tabela de cabos SUBSTITUÍDA)",
+  "w": 1760,
+  "h": 1120
+ },
+ "RackEletrica3": {
+  "title": "Rack – Elétrica v2 1/2 · Diagrama com pré LPF + TPA3255",
+  "w": 1760,
+  "h": 1120
+ },
+ "RackEletrica4": {
+  "title": "Rack – Elétrica v2 2/2 · Placas, bornes e ajuste",
+  "w": 1760,
+  "h": 1120
+ },
+ "RackF1Furacao": {
+  "title": "Rack – Furação 1/2 · Banco e nichos",
+  "w": 1760,
+  "h": 1120
+ },
+ "RackF2Furacao": {
+  "title": "Rack – Furação 2/2 · LP, técnico e CD/K7",
+  "w": 1760,
+  "h": 1120
+ },
+ "RackListaCompras": {
+  "title": "Rack – Lista de compras completa",
+  "w": 1760,
+  "h": 1120
+ },
+ "RackM1Banco": {
+  "title": "Rack – Manual 1/5 · Banco",
+  "w": 1760,
+  "h": 1120
+ },
+ "RackM2Nichos": {
+  "title": "Rack – Manual 2/5 · Nichos e plataforma",
+  "w": 1760,
+  "h": 1120
+ },
+ "RackM3LPTecnico": {
+  "title": "Rack – Manual 3/5 · Caixa de LP e módulo técnico",
+  "w": 1760,
+  "h": 1120
+ },
+ "RackM3bTecnicoV2": {
+  "title": "Rack – Manual 3B · Módulo técnico v2",
+  "w": 1760,
+  "h": 1120
+ },
+ "RackM4CDK7": {
+  "title": "Rack – Manual 4/5 · Módulo CD/K7",
+  "w": 1760,
+  "h": 1120
+ },
+ "RackM5Montagem": {
+  "title": "Rack – Manual 5/5 · Montagem, encaixes e acabamento",
+  "w": 1760,
+  "h": 1120
+ },
+ "RackPlanoCorte": {
+  "title": "Rack – Peças 1/3 · Lista de peças",
+  "w": 1760,
+  "h": 1120
+ },
+ "RackPlanoCorteChapa1": {
+  "title": "Rack – Peças 2/3 · Plano de corte chapa 1",
+  "w": 1760,
+  "h": 1360
+ },
+ "RackPlanoCorteChapa2": {
+  "title": "Rack – Peças 3/3 · Plano de corte chapa 2",
+  "w": 1760,
+  "h": 1360
+ },
+ "RackVisual": {
+  "title": "Rack console vintage – Visual com as torres",
+  "w": 1600,
+  "h": 1000
+ },
+ "RackVisualLado": {
+  "title": "Rack console vintage – Visual de lado",
+  "w": 1600,
+  "h": 1000
+ },
+ "Sistema20Canais": {
+  "title": "Sistema – Canais e o que comprar",
+  "w": 1760,
+  "h": 1120
+ },
+ "Sistema20Ligacao": {
+  "title": "Sistema – Ligação completa",
+  "w": 1760,
+  "h": 1120
+ },
+ "SubCorte": {
+  "title": "Sub 12\" – Corte, ligação e materiais",
+  "w": 1760,
+  "h": 1120
+ },
+ "SubManual": {
+  "title": "Sub 12\" – Manual de construção",
+  "w": 1760,
+  "h": 1120
+ },
+ "TorreCorte": {
+  "title": "Torre B.2 – Corte, ligação e materiais",
+  "w": 1760,
+  "h": 1120
+ },
+ "TorreManual": {
+  "title": "Torre B.2 – Manual de construção",
+  "w": 1760,
+  "h": 1120
+ },
+ "Visual": {
+  "title": "Visual final e acabamento",
+  "w": 960,
+  "h": 1120
+ },
+ "PioneerMain": {
+  "title": "Caixa dutada 12\" – Pioneer TS-W312S4 · blueprint",
+  "w": 1600,
+  "h": 1180
+ },
+ "PioneerBandpass": {
+  "title": "Bandpass 4ª ordem – 2× Pioneer TS-W312S4 · blueprint",
+  "w": 1600,
+  "h": 1276
+ },
+ "PioneerDesignA": {
+  "title": "Acabamento – opção A (carpete)",
+  "w": 820,
+  "h": 720
+ },
+ "PioneerDesignB": {
+  "title": "Acabamento – opção B (preto piano)",
+  "w": 820,
+  "h": 720
+ },
+ "PioneerDesignC": {
+  "title": "Acabamento – opção C (madeira)",
+  "w": 820,
+  "h": 720
+ },
+ "PioneerDesignD": {
+  "title": "Acabamento – opção D (carbono)",
+  "w": 820,
+  "h": 720
+ }
+}
